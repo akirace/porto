@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "proj1",
+      "description": "E-commerce App Screenshot",
+      "imageUrl": "https://images.unsplash.com/photo-1480694313141-fce5e697ee25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzY3MzU5NTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "proj2",
+      "description": "Fitness Tracker App Screenshot",
+      "imageUrl": "https://images.unsplash.com/photo-1574340328797-4d35191976e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2NzMzMDQ3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness dashboard"
+    },
+    {
+      "id": "proj3",
+      "description": "Social Media App Screenshot",
+      "imageUrl": "https://images.unsplash.com/photo-1706515524465-edc6fafd3657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzb2NpYWwlMjBmZWVkfGVufDB8fHx8MTc2NzM5NjczNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social feed"
+    },
+    {
+      "id": "proj4",
+      "description": "Smart Home App Screenshot",
+      "imageUrl": "https://images.unsplash.com/photo-1608377205619-03a0b4c4e270?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbWFydCUyMGhvbWV8ZW58MHx8fHwxNzY3MzYwOTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart home"
+    }
+  ]
 }
